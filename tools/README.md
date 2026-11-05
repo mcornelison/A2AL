@@ -1,6 +1,6 @@
 # A2AL Tools
 
-Validation and helper tools for the A2AL/0.5.2 library.
+Validation and helper tools for the A2AL/0.5.3 library.
 
 > `validate_library.py` needs PyYAML. `a2al_lookup.py`, `a2al_preview.py` and `a2al_lint.py` run on the standard library alone; installing tiktoken makes `a2al_preview.py compare` more precise (see [Token backends](#token-backends)). These tools are the only executable code in A2AL. Everything else is documentation and YAML.
 
@@ -232,4 +232,4 @@ Eight broken YAML files (one per failure mode) and one valid file, used by `test
 ## Future tools
 
 - `tokenize_library.py`: fill in the per-entry `tokens: {claude, gpt, llama}` field using the Anthropic API and tiktoken
-- `harvest_terms.py` (roadmap 0.5.2): scan agent inboxes for `term=expansion` definitions used 5 or more times and output candidates ready for a PR
+- `harvest_terms.py` (roadmap 0.6.x): scan agent inboxes for `term=expansion` definitions used 5 or more times and output candidates ready for a PR

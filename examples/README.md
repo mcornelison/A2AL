@@ -1,6 +1,6 @@
 # A2AL Examples
 
-These are plain-text agent-to-agent messages that follow the A2AL/0.5.2 spec (routing header, then a shorthand or prose body). The spec is [`specs/A2A-Core.md`](../specs/A2A-Core.md).
+These are plain-text agent-to-agent messages that follow the A2AL/0.5.3 spec (routing header, then a shorthand or prose body). The spec is [`specs/A2A-Core.md`](../specs/A2A-Core.md).
 
 ## Files
 

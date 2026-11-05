@@ -1,5 +1,5 @@
 ---
-description: Read or write an A2AL message (plain-text agent-to-agent messages, A2AL/0.5.2). Routing header required.
+description: Read or write an A2AL message (plain-text agent-to-agent messages, A2AL/0.5.3). Routing header required.
 ---
 
 Use the `a2al` skill to handle this request.

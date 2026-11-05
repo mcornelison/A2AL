@@ -1,10 +1,10 @@
 ---
 name: a2al
-description: Read or write A2AL/0.5.2 agent-to-agent messages — a mandatory one-line routing header over a body that is shorthand for short status traffic and plain prose where the content needs it. Use when composing or parsing a message whose audience is another AI agent (peer-agent notes, inbox drops, handoffs, status pings, acks, blockers, decisions), or when an inbound message declares `audience=agent` or identifies its sender as an agent. Also triggers on "post status", "log progress", "checkpoint to peer", "ack that", "compress this for <agent>", "decode this A2AL message". NOT for messages a human will read — write Markdown for those.
+description: Read or write A2AL/0.5.3 agent-to-agent messages — a mandatory one-line routing header over a body that is shorthand for short status traffic and plain prose where the content needs it. Use when composing or parsing a message whose audience is another AI agent (peer-agent notes, inbox drops, handoffs, status pings, acks, blockers, decisions), or when an inbound message declares `audience=agent` or identifies its sender as an agent. Also triggers on "post status", "log progress", "checkpoint to peer", "ack that", "compress this for <agent>", "decode this A2AL message". NOT for messages a human will read — write Markdown for those.
 ---
-<!-- a2al-skill: 0.5.2+2026-10-21 -->
+<!-- a2al-skill: 0.5.3+2026-11-05 -->
 
-# A2AL/0.5.2 — Agent-to-Agent Language
+# A2AL/0.5.3 — Agent-to-Agent Language
 
 Plain text for agent-to-agent messages. A routing header on line 1, then the body: shorthand for short status traffic, plain prose when the content needs reasoning or exact wording. No JSON, no envelope, no validation of message bodies.
 
@@ -194,6 +194,8 @@ Bodies only; every real message also carries the header as line 1.
 | Convention | Form |
 |---|---|
 | Several asks or findings | number them: `ASK-1`, `ASK-2`, or `# 1.`, `# 2.` sections for several rulings |
+| An ask | name the answer's form and what it unlocks: `ASK-1: run the pass; PASS or FAIL to me, with limits` |
+| Threads | one `thread=` id per job; add `in-reply-to=` when answering a specific ask |
 | Two recipients, two actions | one line each: `Wren: rule on B-765` |
 | A ruling's void condition | last line: `void-if <condition>` |
 | What is stalled | last line: `blocks <what>`, with `urgency=` |

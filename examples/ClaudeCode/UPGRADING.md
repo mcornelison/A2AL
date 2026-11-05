@@ -1,6 +1,6 @@
 # Upgrading an A2AL Install
 
-How to move an existing A2AL install to a newer version. This applies to any upgrade inside the 0.x.x line (e.g. 0.5.1 → 0.5.2).
+How to move an existing A2AL install to a newer version. This applies to any upgrade inside the 0.x.x line (e.g. 0.5.2 → 0.5.3).
 
 ## TL;DR
 
@@ -11,7 +11,7 @@ A2AL releases inside 0.x.x are **additive and backward-compatible**. Upgrading m
 2. Re-sync library:  copy the updated core.yaml + any NEW domain files into the library your agent ACTUALLY LOADS
 3. Bump skill:       re-copy examples/ClaudeCode/skills/a2al/SKILL.md + commands/a2al.md
 4. Bump heading:     CLAUDE.md "## A2AL/<old>" → "## A2AL/<new>"
-5. Verify:           python tools/validate_library.py   → expect "OK: 168 entries across 7 files" at 0.5.2
+5. Verify:           python tools/validate_library.py   → expect "OK: 168 entries across 7 files" at 0.5.3
 ```
 
 Or run [`INSTALL-PROMPT.md`](./INSTALL-PROMPT.md) in re-sync mode, which automates steps 2–4 **for the clone-and-point and copy-locally modes** (see the library-mode caveat below).
@@ -50,6 +50,13 @@ Where your agent loads vocabulary from decides what you re-sync. There are **thr
 ## Domain loading after upgrade
 
 A new domain file is opt-in. Load it per-topic like the others — **unless** that domain *is* your daily traffic, in which case bundle it into your always-load set alongside `core.yaml`. Workspaces with no footprint in a domain can skip its file entirely; the validator does not require a fixed set of files.
+
+## What changed in 0.5.3
+
+- **Guidance only.** No new header fields, no new library terms; the library stays at **168 entries across 7 files**.
+- **Asks name the answer's form** (§7.11): `ASK-1: run the pass; PASS or FAIL to me, with limits.`
+- **Threading** (§3.2, §7.11): keep one `thread=` id per job, and set `in-reply-to=` when answering a specific message or ask.
+- **Skill stamp** is now `0.5.3+2026-11-05`; re-sync your vendored `SKILL.md`.
 
 ## What changed in 0.5.2
 

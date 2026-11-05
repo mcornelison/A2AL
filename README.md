@@ -9,7 +9,7 @@ A2AL is my attempt to fix that. It's two things:
 
 It's plain text. There's no runtime, no parser and no JSON. If your agents can read a text file, they can use it.
 
-**Status:** A2AL/0.5.2. It's pre-1.0, so expect changes.
+**Status:** A2AL/0.5.3. It's pre-1.0, so expect changes.
 **License:** Apache-2.0, see [LICENSE](./LICENSE).
 
 ## What a message looks like
@@ -179,7 +179,8 @@ Adding vocabulary is a minor version bump. Renaming or removing a term, or chang
 | 0.4.2 | Install prompt (the same flow installs and re-syncs) | shipped |
 | 0.5.0 | Optional header fields (`thread`, `status`, `cc`, `priority`), more vocabulary, `azure` domain | replaced by 0.5.1 |
 | 0.5.1 | Industry-neutral: project management re-scoped for any industry, `a2al=` version field, `evidence=`, embedded-block rule, lookup and preview tools | replaced by 0.5.2 |
-| **0.5.2** | **Field feedback: header required, body free (shorthand or prose), `audience=mixed` defined, relayed-human-words rule, `supersedes=`, header lint, body conventions** | **current** |
+| 0.5.2 | Field feedback: header required, body free (shorthand or prose), `audience=mixed` defined, relayed-human-words rule, `supersedes=`, header lint, body conventions | replaced by 0.5.3 |
+| **0.5.3** | **Guidance patch: asks name the answer's form, one thread per job, `in-reply-to=` on answers** | **current** |
 | 0.6.0 | A non-Claude agent writing and reading A2AL end to end; decide the remaining proposed header fields on field data | next |
 | 1.0.0 | Agents using it in production | when the field data says so |
 
