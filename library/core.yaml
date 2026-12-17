@@ -50,6 +50,10 @@ entries:
   - term: pending
     expansion: pending
     example: "review pending"
+  - term: unknown
+    expansion: status cannot be determined from available information
+    example: "status=unknown -- awaiting source confirmation"
+    notes: "Use when the current status cannot be established from available information. Distinct from pending, which indicates an outstanding action or response."
   - term: waiting
     expansion: waiting on a dependency or response
     example: "waiting on Juno sign-off"
